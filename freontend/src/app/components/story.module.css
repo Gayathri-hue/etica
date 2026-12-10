@@ -1,0 +1,156 @@
+.section {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 66px 24px;
+  background: #ffffff;
+  color: #111111;
+}
+
+.heading {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 56px;
+  text-align: center;
+  color: #111111;
+}
+
+.subtitle {
+  margin: 12px 0 0;
+  font-size: 15px;
+  line-height: 22px;
+  text-align: center;
+  color: #8a8a8a;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 1296px;
+  margin: 43px auto 0;
+}
+
+.card {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  min-height: 396px;
+  padding: 15px 14px;
+  background: #f3f3f3;
+  border-radius: 20px;
+}
+
+.card:nth-child(even) {
+  background: #ebeced;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 42px 0 12px 24px;
+}
+
+.date {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ff4f1f;
+}
+
+.title {
+  margin: 12px 0 0;
+  font-size: clamp(32px, 3.4vw, 48px);
+  font-weight: 500;
+  line-height: 1.11;
+}
+
+.title span,
+.text span {
+  display: block;
+}
+
+.text {
+  margin: 14px 0 24px;
+  font-size: 16px;
+  line-height: 26px;
+  color: #333333;
+}
+
+.viewMore {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+  font-size: 16px;
+  font-weight: 500;
+  color: #111111;
+  text-decoration: none;
+}
+
+.imageBox {
+  position: relative;
+  flex-shrink: 0;
+  width: 44%;
+  max-width: 560px;
+  min-height: 366px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.button {
+  position: absolute;
+  right: 19px;
+  bottom: 19px;
+  left: 19px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 60px;
+  background: #ffffff;
+  border-radius: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #111111;
+  text-decoration: none;
+}
+
+/* tablet and mobile */
+@media (max-width: 900px) {
+  .heading {
+    font-size: 26px;
+    line-height: 40px;
+  }
+
+  .card {
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    gap: 0;
+    padding: 12px;
+  }
+
+  .imageBox {
+    width: 100%;
+    max-width: none;
+    min-height: 260px;
+  }
+
+  .content {
+    padding: 20px 10px 8px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .title span,
+  .text span {
+    display: inline;
+  }
+}

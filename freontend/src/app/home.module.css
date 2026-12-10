@@ -1,0 +1,16 @@
+.page {
+  width: 100%;
+  overflow-x: hidden;
+  background: #fff;
+  color: #1d1b1b;
+}
+.page * {
+  box-sizing: border-box;
+  font-family: inherit;
+}
+.page :where(h1, h2, h3, p) {
+  margin: 0;
+}
+.page a {
+  text-decoration: none;
+}
