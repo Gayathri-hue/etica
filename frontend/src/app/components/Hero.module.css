@@ -1,9 +1,11 @@
 .hero {
   position: relative;
   width: 100%;
+    height: 85vh;
+
   aspect-ratio: 928 / 514;
   min-height: 520px;
-  border-radius: 0 0 12px 12px;
+  /* border-radius: 0 0 12px 12px; */
   background: #c8741f url("/Sunset%20Mountain%20Roadtrip.png") center / cover
     no-repeat;
 }
@@ -127,7 +129,7 @@
 @media (max-width: 900px) {
   .hero {
     aspect-ratio: auto;
-    height: 90vh;
+    height: 85vh;
   }
   .header {
     padding: 14px 16px;

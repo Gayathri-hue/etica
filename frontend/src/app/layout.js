@@ -1,8 +1,7 @@
 import { Outfit } from "next/font/google";
 import "./globals.css";
 import "antd/dist/reset.css";
-
-// import Providers from "./providers.js";
+import OrangeCursor from "./components/OrangeCursor";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -17,7 +16,10 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={outfit.variable}>
-      <body>{children}</body>
+      <body>
+        <OrangeCursor />
+        {children}
+      </body>
     </html>
   );
 }

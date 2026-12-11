@@ -10,6 +10,7 @@ import styles from "./home.module.css";
 import OurCustomer from "./components/ourcustomer";
 import Stories from "./components/Stories";
 import Footer from "./components/Footer";
+import PopularPackages from "./components/PopularPackages";
 
 const poppins = Poppins({ subsets: ["latin"], weight: ["400", "500", "600"] });
 
@@ -24,6 +25,7 @@ export default async function HomePage() {
       <Adventure />
       <Deals />
       <WhyTravel />
+      <PopularPackages />
       <OurCustomer />
       <Stories />
       <Footer />

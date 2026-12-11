@@ -68,3 +68,23 @@
     margin: 0;
   }
 }
+
+
+.card {
+  cursor: pointer;
+  transition: color 0.4s ease, border-color 0.4s ease;
+}
+.card svg {
+  transition: transform 0.6s ease, color 0.4s ease;
+}
+
+@media (hover: hover) {
+  .card:hover {
+    color: #b8905f;
+    border-color: #0f766e;
+  }
+  .card:hover svg {
+    color: #161717;
+    transform: rotate(360deg);
+  }
+}
