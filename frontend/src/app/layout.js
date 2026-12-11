@@ -10,7 +10,7 @@ const outfit = Outfit({
 });
 
 export const metadata = {
-  title: "Solar Panel",
+  title: "Etica-UI",
 };
 
 export default function RootLayout({ children }) {
